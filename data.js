@@ -99,16 +99,6 @@ const yogaCenters = [
         type: "Government Institute",
         description: "Autonomous organization under Ministry of AYUSH"
     },
-    {
-        name: "Art of Living International Center",
-        lat: 28.4595,
-        lng: 77.0266,
-        state: "Delhi",
-        city: "New Delhi",
-        address: "21st Km, Kanalakere, Udayapura, Bangalore-Delhi Highway",
-        type: "Wellness Center",
-        description: "Founded by Sri Sri Ravi Shankar"
-    },
     
     // Uttarakhand
     {
@@ -214,15 +204,27 @@ const yogaCenters = [
         description: "Focus on yoga education and therapeutic applications"
     },
     
-    // Haryana
+    // Uttarakhand
     {
         name: "Patanjali Yogpeeth",
         lat: 29.9457,
         lng: 77.7085,
-        state: "Haryana",
+        state: "Uttarakhand",
         city: "Haridwar",
-        address: "Haridwar, Near Delhi",
+        address: "Bahadrabad, Haridwar",
         type: "Mega Center",
         description: "One of the largest yoga institutes, founded by Baba Ramdev"
+    },
+    
+    // Haryana
+    {
+        name: "Brahma Kumaris Headquarters",
+        lat: 28.6139,
+        lng: 76.9861,
+        state: "Haryana",
+        city: "Gurgaon",
+        address: "Shanti Sarovar Campus, Gurgaon",
+        type: "Spiritual Center",
+        description: "Offers Raja Yoga meditation and spiritual wisdom"
     }
 ];
